@@ -197,7 +197,6 @@ section { position: relative; overflow: hidden; }
 .chat-orb { width: 467px; height: 467px; }
 /* 오브 속 LangON BI는 모션이 켜졌을 때만 main.js가 보여 줍니다 (정지 화면에서는 "답변 보내는 중"만 표시) */
 .chat-logo { left: 467px; top: 70px; width: 467px; height: 467px; display: flex; align-items: center; justify-content: center; gap: 14px; pointer-events: none; visibility: hidden; opacity: 0; }
-.chat-logo img:last-child { margin-top: 6px; }
 .chat-status { position: absolute; left: 467px; top: 280px; width: 467px; text-align: center; font-weight: 700; font-size: 39px; color: #fff; }
 .dots i { display: inline-block; font-style: normal; }
 .chat-topic { width: 310px; padding: 24px; border-radius: 23px; background: #fff; display: flex; flex-direction: column; gap: 8px; font-weight: 700; white-space: nowrap; }
