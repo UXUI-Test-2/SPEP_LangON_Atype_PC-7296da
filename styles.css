@@ -108,7 +108,6 @@ section { position: relative; overflow: hidden; }
 .gnb-inner { width: 1200px; height: 100%; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
 .gnb-left { display: flex; align-items: center; gap: 75px; }
 .logo { display: flex; align-items: flex-start; gap: 10px; }
-.logo-wordmark { margin-top: 0.5px; }
 .gnb-nav { display: flex; gap: 53px; font-size: 16px; font-weight: 500; color: #454b57; }
 .gnb-nav a, .gnb-login { transition: color 0.2s; }
 .gnb-nav a:hover, .gnb-login:hover { color: var(--blue-text); }
