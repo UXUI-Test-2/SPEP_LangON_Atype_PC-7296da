@@ -256,7 +256,7 @@ section { position: relative; overflow: hidden; }
 .flow-arrow img { width: 55px; height: 67px; flex: none; }
 
 /* ---------- 05 Guided Chat ---------- */
-.guided { height: 1212px; background: var(--soft-2); }
+.guided { min-height: 1524px; background: var(--soft-2); }
 .guided .frame { display: flex; gap: 80px; align-items: flex-start; padding: 150px 360px; }
 .guided-left { position: sticky; top: 140px; width: 420px; flex: none; display: flex; flex-direction: column; gap: 32px; }
 .guided .title-59, .guided .desc-18 { white-space: nowrap; }
@@ -270,7 +270,7 @@ section { position: relative; overflow: hidden; }
 .stepper-tx h3 { font-weight: 700; font-size: 32px; color: #141b38; }
 .stepper-desc { font-size: 17px; color: var(--gray-2); }
 .stepper-pill { padding: 10px 16px; border-radius: 999px; background: #f3f7ff; font-weight: 500; font-size: 14px; color: var(--blue-text); }
-.stepper-visual { position: relative; width: 300px; height: 240px; flex: none; border-radius: 24px; overflow: hidden; background: #eaf1ff; }
+.stepper-visual { position: relative; width: 300px; height: 344px; flex: none; border-radius: 24px; overflow: hidden; background: #eaf1ff; }
 .stepper-bg { position: absolute; left: 0; top: -10px; width: 300px; height: 383px; border-radius: 22px; overflow: hidden; }
 .stepper-bg.is-grad { background: linear-gradient(128deg, #3ee6c1 0%, #2f6bff 40%, #6c9bff 80%, #d8f06a 100%); }
 .phone-sm .t-bold, .phone-sm .t-semi { color: var(--ink); }
