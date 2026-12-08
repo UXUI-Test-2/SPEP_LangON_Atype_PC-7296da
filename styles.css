@@ -111,7 +111,7 @@ section { position: relative; overflow: hidden; }
 .gnb-nav { display: flex; gap: 53px; font-size: 16px; font-weight: 500; color: #454b57; }
 .gnb-nav a, .gnb-login { transition: color 0.2s; }
 .gnb-nav a:hover, .gnb-login:hover { color: var(--blue-text); }
-.caret { margin-left: 6px; font-size: 13px; }
+.caret { margin-left: 4px; width: 16px; height: 16px; vertical-align: -3px; flex: none; }
 .gnb-right { display: flex; align-items: center; gap: 48px; }
 .gnb-login { font-size: 16px; font-weight: 500; color: #454b57; }
 
